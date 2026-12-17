@@ -1,14 +1,19 @@
 {
-  "generatedAt": "2026-12-16T22:17:20.642Z",
+  "generatedAt": "2026-12-17T01:22:13.460Z",
   "bullishSectors": [
-    "Industrials",
+    "Basic Materials",
+    "Communication Services",
+    "Consumer Defensive",
+    "Financial Services",
+    "Healthcare",
     "Real Estate",
+    "Technology",
     "Utilities"
   ],
   "totalScreened": 0,
   "totalQualified": 0,
   "debug": [
-    "Bullish sectors (2026-12-15): Industrials, Real Estate, Utilities",
+    "Bullish sectors (2026-12-16): Basic Materials, Communication Services, Consumer Defensive, Financial Services, Healthcare, Real Estate, Technology, Utilities",
     "FMP 402 stock-list: Restricted Endpoint: This endpoint is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmodelingprep.com/",
     "stock-list fatal: FMP 402 stock-list: Restricted Endpoint: This endpoint is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmodelingprep.com/"
   ],
